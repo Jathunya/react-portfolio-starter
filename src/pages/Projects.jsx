@@ -4,10 +4,10 @@ import projects from '../data/projects.js'
 export default function Projects(){
   return (
     <main className="container section">
-      <h2>Projects</h2>
-      <p className="lead">All my projects, with links and tech stack.</p>
+      <h2 className='font-bold text-4xl'>PROJECTS</h2>
+      <p className="font-medium mb-5">All my projects, with links and tech stack.</p>
       <div className="grid">
-        {projects.map((p, i) => <ProjectCard key={i} {...p} />)}
+        <ProjectCard />
       </div>
     </main>
   )

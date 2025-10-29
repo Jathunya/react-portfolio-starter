@@ -6,7 +6,7 @@ export default function Navbar(){
       <div className="container nav-inner">
         <div className="brand">
           <span className="brand-dot" />
-          <span>Thunyaluk</span>
+          <span>PORTFOLIO</span>
         </div>
         <nav className="links">
           <NavLink to="/" end className={({isActive}) => isActive ? 'active' : undefined}>Home</NavLink>

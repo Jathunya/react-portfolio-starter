@@ -3,7 +3,7 @@ export default function Footer(){
   return (
     <footer className="footer">
       <div className="container">
-        <small>© {year} Your Name — Built with React + Vite</small>
+        <small>© {year} Thunyaluk — Built with React + Vite</small>
       </div>
     </footer>
   )

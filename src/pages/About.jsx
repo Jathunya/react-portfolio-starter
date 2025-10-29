@@ -1,8 +1,14 @@
 export default function About(){
   return (
     <main className="container section">
-      <h2>About</h2>
-      <p className="lead">
+      <h2 className="font-bold text-5xl">ABOUT</h2>
+     <div className="flex gap-6">
+       <div>
+        <img src='/image/mypic.JPG' 
+      className="w-60 h-80 object-cover object-[45%_70%] rounded-lg"></img>
+      </div>
+      <div>
+        <p className="lead mb-5">
         I’m a junior full‑stack developer trained at Generation Thailand. 
         I enjoy React, Tailwind, Node.js/Express, and database design.
       </p>
@@ -30,6 +36,8 @@ export default function About(){
           </div>
         </article>
       </div>
+      </div>
+     </div>
     </main>
   )
 }
